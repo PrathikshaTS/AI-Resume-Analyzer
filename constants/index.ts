@@ -62,7 +62,7 @@ export const resumes: Resume[] = [
     {
         id: "3",
         companyName: "Apple",
-        jobTitle: "iOS Developer",
+        jobTitle: "Backend Developer",
         imagePath: "/images/resume_03.png",
         resumePath: "/resumes/resume-3.pdf",
         feedback: {
@@ -152,7 +152,7 @@ export const resumes: Resume[] = [
     {
         id: "6",
         companyName: "Apple",
-        jobTitle: "iOS Developer",
+        jobTitle: "UX Designer",
         imagePath: "/images/resume_03.png",
         resumePath: "/resumes/resume-3.pdf",
         feedback: {
